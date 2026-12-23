@@ -1,0 +1,102 @@
+{
+  "format": "netlab-course",
+  "version": 1,
+  "id": "ccna-200-301",
+  "title": "CCNA 200-301",
+  "subtitle": "Cisco Certified Network Associate",
+  "description": "Local CCNA practice course with reviewed keys and explanations.",
+  "examName": "CCNA 200-301",
+  "passLine": 82.5,
+  "durationMinutes": 120,
+  "examForms": 9,
+  "domains": [
+    {
+      "id": 1,
+      "name": "Network Fundamentals",
+      "pct": 20,
+      "color": "#5eead4"
+    },
+    {
+      "id": 2,
+      "name": "Network Access",
+      "pct": 20,
+      "color": "#7dd3fc"
+    },
+    {
+      "id": 3,
+      "name": "IP Connectivity",
+      "pct": 25,
+      "color": "#a5b4fc"
+    },
+    {
+      "id": 4,
+      "name": "IP Services",
+      "pct": 10,
+      "color": "#fbbf24"
+    },
+    {
+      "id": 5,
+      "name": "Security Fundamentals",
+      "pct": 15,
+      "color": "#f0abfc"
+    },
+    {
+      "id": 6,
+      "name": "Automation and Programmability",
+      "pct": 10,
+      "color": "#fda4af"
+    }
+  ],
+  "studyTopics": [
+    {
+      "id": "foundations",
+      "name": "Network foundations"
+    },
+    {
+      "id": "addressing",
+      "name": "IP addressing & subnetting"
+    },
+    {
+      "id": "switching",
+      "name": "Switching, VLANs & STP"
+    },
+    {
+      "id": "wireless",
+      "name": "Wireless & WLAN"
+    },
+    {
+      "id": "routing",
+      "name": "Routing & path selection"
+    },
+    {
+      "id": "services",
+      "name": "IP services"
+    },
+    {
+      "id": "security",
+      "name": "Security"
+    },
+    {
+      "id": "automation",
+      "name": "Automation & SDN"
+    }
+  ],
+  "questionsFile": "questions.json",
+  "explanationsFile": "explanations.json",
+  "imagesDir": "images",
+  "generatedBy": "scripts/build-course.mjs",
+  "sourceFacts": {
+    "rawRecords": 760,
+    "unkeyedRawRecordsExcluded": 216,
+    "excludedQuestion": 148,
+    "studyOnlyQuestions": [
+      207,
+      379
+    ],
+    "addedExams": {
+      "exam7": 90,
+      "exam8": 90,
+      "exam9": 230
+    }
+  }
+}

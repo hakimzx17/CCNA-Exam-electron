@@ -1,0 +1,114 @@
+{
+  "format": "netlab-course",
+  "version": 1,
+  "id": "ine-ccna-network-fundamentals",
+  "title": "INE CCNA Network Fundamentals Exam Review",
+  "subtitle": "165 questions from the INE CCNA Exam Assessment PDFs",
+  "description": "All questions extracted from the nine INE CCNA Network Fundamentals exam-review PDFs, including diagram and matching tasks kept as study-only screenshots. 147 questions have check-mark answer keys and are exam eligible.",
+  "examName": "INE CCNA Network Fundamentals",
+  "passLine": 82.5,
+  "durationMinutes": 120,
+  "domains": [
+    {
+      "id": 1,
+      "name": "Network Fundamentals",
+      "pct": 100,
+      "color": "#5eead4"
+    }
+  ],
+  "studyTopics": [
+    {
+      "id": "networking-basics",
+      "name": "Networking basics"
+    },
+    {
+      "id": "osi-model",
+      "name": "OSI model & encapsulation"
+    },
+    {
+      "id": "network-topologies",
+      "name": "Network topologies & architectures"
+    },
+    {
+      "id": "wan-technologies",
+      "name": "WAN technologies"
+    },
+    {
+      "id": "cabling",
+      "name": "Cabling & media"
+    },
+    {
+      "id": "switch-interfaces",
+      "name": "Switch interfaces & status"
+    },
+    {
+      "id": "transport-layer",
+      "name": "TCP/UDP transport"
+    },
+    {
+      "id": "ipv4-addressing",
+      "name": "IPv4 addressing & subnetting"
+    },
+    {
+      "id": "ipv6-addressing",
+      "name": "IPv6 addressing"
+    },
+    {
+      "id": "ip-verification",
+      "name": "IP parameter verification"
+    },
+    {
+      "id": "wireless",
+      "name": "Wireless & WLAN"
+    },
+    {
+      "id": "virtualization",
+      "name": "Virtualization & cloud"
+    },
+    {
+      "id": "ethernet-switching",
+      "name": "Ethernet switching"
+    }
+  ],
+  "questionsFile": "questions.json",
+  "explanationsFile": "explanations.json",
+  "imagesDir": "images",
+  "generatedBy": "extract_questions_v4.py + build_ine_course.py",
+  "sourceFacts": {
+    "rawRecords": 165,
+    "excludedQuestion": null,
+    "studyOnlyQuestions": [
+      "ine029",
+      "ine031",
+      "ine038",
+      "ine056",
+      "ine061",
+      "ine062",
+      "ine063",
+      "ine067",
+      "ine068",
+      "ine078",
+      "ine080",
+      "ine097",
+      "ine100",
+      "ine107",
+      "ine117",
+      "ine138",
+      "ine151",
+      "ine152"
+    ],
+    "questionCount": 165,
+    "keyedQuestionCount": 147,
+    "sourcePdfs": [
+      "CCNA-Exam-Review_Fundamentals-1_11.pdf",
+      "CCNA-Exam-Review_Fundamentals-1_12.pdf",
+      "CCNA-Exam-Review_Fundamentals-1_8_9.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_1.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_13.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_2.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_3-4.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_5.pdf",
+      "CCNA-Exam-Review_Fundamentals_1_6-7_10.pdf"
+    ]
+  }
+}

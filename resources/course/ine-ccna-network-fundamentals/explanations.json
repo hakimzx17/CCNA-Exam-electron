@@ -1,0 +1,1490 @@
+{
+  "version": 1,
+  "entries": {
+    "ine001": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: D. Local Area Network. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine001"
+    },
+    "ine002": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: B. MAN; D. WAN. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine002"
+    },
+    "ine003": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: B. Network Interface Card. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine003"
+    },
+    "ine004": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. Ethernet. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine004"
+    },
+    "ine005": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: C. MAC. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine005"
+    },
+    "ine006": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: D. Wi-Fi. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine006"
+    },
+    "ine007": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: C. IEEE. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine007"
+    },
+    "ine008": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. IETF. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine008"
+    },
+    "ine009": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: C. Request For Comment. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine009"
+    },
+    "ine010": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: B. 802.11. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine010"
+    },
+    "ine011": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. A router can forward packets between WANs and LANs. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine011"
+    },
+    "ine012": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: C. Source MAC Address; D. Destination MAC Address; E. TTL. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine012"
+    },
+    "ine013": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: C. Router. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine013"
+    },
+    "ine014": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: B. A Layer-3 switch would allow the routing between broadcast domains to be implemented directly on Device-1.; D. A Layer-3 switch could implement a routing protocol to advertise its broadcast domains. A Layer-2 switch cannot do this.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine014"
+    },
+    "ine015": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: B. Destination MAC Address. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine015"
+    },
+    "ine016": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: D. Firewall. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine016"
+    },
+    "ine017": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: B. AVC; D. URL Filtering. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine017"
+    },
+    "ine018": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. Security Zones. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine018"
+    },
+    "ine019": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: A. Router; E. Next-Generation Firewall; F. Controller. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine019"
+    },
+    "ine020": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: D. Access Point. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine020"
+    },
+    "ine021": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: D. Access Point. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine021"
+    },
+    "ine022": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: B. Cisco DNA Center. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine022"
+    },
+    "ine023": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answers: A. Servers typically connect to the network via a wired connection.; D. Servers typically are configured with a static IP address. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine023"
+    },
+    "ine024": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: C. To power Wi-Fi Access Points that have been installed in the ceiling. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine024"
+    },
+    "ine025": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. Switch. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine025"
+    },
+    "ine026": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: B. PD. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine026"
+    },
+    "ine027": {
+      "topicName": "Networking basics",
+      "topic": "Networks move data between endpoints. A LAN is a local network, a WAN spans service-provider links, and a NIC gives a device its network interface. Clients request services; servers provide them. Switches, routers, firewalls, and wireless access points fill different roles.",
+      "correct": "Keyed answer: A. PoE Power Class. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine027"
+    },
+    "ine028": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Keyed answers: A. The TCP/IP model has four layers; D. The OSI model has seven layers; F. The OSI model contains a Presentation layer. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine028"
+    },
+    "ine029": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine029"
+    },
+    "ine030": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Keyed answers: B. Telnet - Application Layer; C. 802.11 - Data Link Layer. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine030"
+    },
+    "ine031": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine031"
+    },
+    "ine032": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Keyed answer: C. Adjacent-layer interaction. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine032"
+    },
+    "ine033": {
+      "topicName": "OSI model & encapsulation",
+      "topic": "The OSI model splits network communication into seven layers, from Physical (bits) through Data Link (frames), Network (packets), Transport (segments/datagrams), Session, Presentation, and Application. Encapsulation adds each layer's header as data moves down the stack; decapsulation reverses the process. The TCP/IP model condenses these functions into link, internet, transport, and application layers.",
+      "correct": "Keyed answer: A. Same-layer interaction. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine033"
+    },
+    "ine034": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: D. Access Switches. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine034"
+    },
+    "ine035": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: A. Star, Partial Mesh. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine035"
+    },
+    "ine036": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: A. 2-tier design. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine036"
+    },
+    "ine037": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: C. Core. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine037"
+    },
+    "ine038": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine038"
+    },
+    "ine039": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answers: C. Each spine switch must connect to every leaf switch.; D. A spine switch must not connect to another spine switch.; E. Endpoints connect only to leaf switches. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine039"
+    },
+    "ine040": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answers: B. Unlike a spine-leaf design, in a 2-tier design the distribution switches have redundant connections to each other.; C. Unlike a 2-tier design, in a spine-leaf design each leaf switch has a connection to every spine switch.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine040"
+    },
+    "ine041": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answer: B. UNI. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine041"
+    },
+    "ine042": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answer: D. EVC. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine042"
+    },
+    "ine043": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answer: B. E-LAN. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine043"
+    },
+    "ine044": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answer: B. Before the Layer-3 header. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine044"
+    },
+    "ine045": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answers: A. Customer edge routers form a routing relationship with provider edge routers.; D. The MPLS network provides security by isolating data between different customers. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine045"
+    },
+    "ine046": {
+      "topicName": "WAN technologies",
+      "topic": "WAN services connect sites across a service provider's network. Leased lines provide dedicated bandwidth, Metro Ethernet offers scalable Layer-2 connectivity, and MPLS uses labels to forward traffic across a provider cloud. CPE sits at the customer site, the CO is the provider's local office, and CE/PE routers mark the customer/provider boundary.",
+      "correct": "Keyed answer: E. All these answers are correct. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine046"
+    },
+    "ine047": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: D. CO. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine047"
+    },
+    "ine048": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answers: A. They sit at Layer-1 of the OSI model; D. They do not define a data link layer protocol. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine048"
+    },
+    "ine049": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: E. None of these answers are correct. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine049"
+    },
+    "ine050": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: D. Elastic routing. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine050"
+    },
+    "ine051": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: C. The users who request the resources of an on-premise private cloud, and the people that create the private cloud all work for the same company.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine051"
+    },
+    "ine052": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: A. IaaS. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine052"
+    },
+    "ine053": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: B. SaaS. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine053"
+    },
+    "ine054": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answers: A. No WAN SLA is available; C. Decreased security; D. Reduced QoS capabilities. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine054"
+    },
+    "ine055": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Keyed answer: D. Intercloud Exchange. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine055"
+    },
+    "ine056": {
+      "topicName": "Network topologies & architectures",
+      "topic": "Campus designs commonly use two-tier (access + distribution) or three-tier (access + distribution + core) architectures; spine-leaf is a scalable data-center design in which every leaf connects to every spine. WAN, SOHO, on-premises, and cloud designs trade off cost, resiliency, and scale. Cloud service models divide responsibility: IaaS provides infrastructure, PaaS provides a platform, and SaaS provides the application.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine056"
+    },
+    "ine057": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answer: A. Fiber Cabling. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine057"
+    },
+    "ine058": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answer: B. 802.3z. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine058"
+    },
+    "ine059": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answer: C. T. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine059"
+    },
+    "ine060": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answer: C. Twisting each pair of wires within a cable around themselves. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine060"
+    },
+    "ine061": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine061"
+    },
+    "ine062": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine062"
+    },
+    "ine063": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine063"
+    },
+    "ine064": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answers: A. PC to PC; C. PC to Router. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine064"
+    },
+    "ine065": {
+      "topicName": "Cabling & media",
+      "topic": "Ethernet media include twisted-pair copper and fiber. Copper categories (Cat5e, Cat6) and Ethernet standards such as 10BASE-T/100BASE-T define distance and speed; fiber supports longer runs and higher bandwidth. Straight-through cables connect unlike devices, while crossover cables connect like devices. RJ-45 is the common copper connector; fiber uses LC/SC connectors.",
+      "correct": "Keyed answers: B. SMF utilizes lasers as its light source.; D. SMF cabling is thinner than MMF cabling; F. SMF cables can transmit data for longer distances than MMF cables. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine065"
+    },
+    "ine066": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Keyed answer: B. Node-A's NIC card will settle at 100Mbps and Half-Duplex. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine066"
+    },
+    "ine067": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine067"
+    },
+    "ine068": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine068"
+    },
+    "ine069": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Keyed answers: B. The interface cannot receive or transmit frames.; C. A feature on that interface has detected a problem.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine069"
+    },
+    "ine070": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Keyed answer: A. The switch has received many frames that are smaller than the legal minimum Ethernet frame size. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine070"
+    },
+    "ine071": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Keyed answers: C. They can only occur on Half-Duplex links; D. It is normal to see some of them on Half-Duplex links. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine071"
+    },
+    "ine072": {
+      "topicName": "Switch interfaces & status",
+      "topic": "A switch interface reports line and protocol status. up/up means the link is working; down/down usually means no cable or a remote-end problem; administratively down means it was shut down; err-disabled means the switch disabled it (often for a violation). Speed, duplex, and input/output error counters help diagnose physical and data-link problems.",
+      "correct": "Keyed answer: A. Giant. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine072"
+    },
+    "ine073": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: D. Transport Layer. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine073"
+    },
+    "ine074": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: C. Multiplexing using ports. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine074"
+    },
+    "ine075": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: A. Lower overhead. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine075"
+    },
+    "ine076": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: C. Hypertext data transfer. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine076"
+    },
+    "ine077": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answers: A. An IP address; C. A transport protocol identifier; D. A port number. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine077"
+    },
+    "ine078": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine078"
+    },
+    "ine079": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: B. 3. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine079"
+    },
+    "ine080": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine080"
+    },
+    "ine081": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: B. Forward Acknowledgment. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine081"
+    },
+    "ine082": {
+      "topicName": "TCP/UDP transport",
+      "topic": "TCP and UDP are the main transport protocols. TCP is connection-oriented: it uses a three-way handshake (SYN, SYN-ACK, ACK), sequence numbers, acknowledgments, and retransmission. UDP is connectionless and has less overhead. A socket is an IP address plus a port; well-known ports identify services such as HTTP (80), HTTPS (443), SSH (22), and DNS (53).",
+      "correct": "Keyed answer: A. Sliding Window. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine082"
+    },
+    "ine083": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: A. Class A. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine083"
+    },
+    "ine084": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: D. Class D. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine084"
+    },
+    "ine085": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: D. 128.0.0.0 thru 191.255.255.255. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine085"
+    },
+    "ine086": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: B. 11001101001011010011110011001101. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine086"
+    },
+    "ine087": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: B. 13-hosts. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine087"
+    },
+    "ine088": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: D. 192.168.11.17/28 and 192.168.11.30/28. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine088"
+    },
+    "ine089": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answers: A. This is a broadcast address; D. There are 30-available hosts in this subnet. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine089"
+    },
+    "ine090": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: D. 32-subnets. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine090"
+    },
+    "ine091": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: B. 255.255.255.248. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine091"
+    },
+    "ine092": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: A. RFC 1918. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine092"
+    },
+    "ine093": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: C. 172.32.6.77. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine093"
+    },
+    "ine094": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: C. /20. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine094"
+    },
+    "ine095": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: A. 176.10.0.0 255.255.255.128. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine095"
+    },
+    "ine096": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: B. NAT. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine096"
+    },
+    "ine097": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine097"
+    },
+    "ine098": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: D. 144.12.12.40 255.255.255.248. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine098"
+    },
+    "ine099": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Keyed answer: A. 125.22.76.48. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine099"
+    },
+    "ine100": {
+      "topicName": "IPv4 addressing & subnetting",
+      "topic": "IPv4 addresses are 32 bits, written as four dotted decimal octets. A prefix mask separates the network and host portions; subnetting borrows host bits to create smaller networks. Private ranges (10/8, 172.16/12, 192.168/16), loopback (127.0.0.0/8), APIPA (169.254/16), and multicast (224/4) have special roles. The default masks are /8 for Class A, /16 for Class B, and /24 for Class C.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine100"
+    },
+    "ine101": {
+      "topicName": "IP parameter verification",
+      "topic": "Client OS commands reveal and test IP configuration. Windows uses ipconfig, macOS/Linux use ifconfig or ip, and ping tests reachability while traceroute/tracert shows the path. Check the address, mask, gateway, and DNS values before assuming a routing problem.",
+      "correct": "Keyed answer: B. ipconfig /all. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine101"
+    },
+    "ine102": {
+      "topicName": "IP parameter verification",
+      "topic": "Client OS commands reveal and test IP configuration. Windows uses ipconfig, macOS/Linux use ifconfig or ip, and ping tests reachability while traceroute/tracert shows the path. Check the address, mask, gateway, and DNS values before assuming a routing problem.",
+      "correct": "Keyed answer: C. netstat -rn. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine102"
+    },
+    "ine103": {
+      "topicName": "IP parameter verification",
+      "topic": "Client OS commands reveal and test IP configuration. Windows uses ipconfig, macOS/Linux use ifconfig or ip, and ping tests reachability while traceroute/tracert shows the path. Check the address, mask, gateway, and DNS values before assuming a routing problem.",
+      "correct": "Keyed answer: B. ifconfig. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine103"
+    },
+    "ine104": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: D. 128. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine104"
+    },
+    "ine105": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: C. 2001:0011:2222:0000:0013:5555:0200:0abc. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine105"
+    },
+    "ine106": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: D. 2001::ab:0:a123:0:40. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine106"
+    },
+    "ine107": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine107"
+    },
+    "ine108": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: D. /64. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine108"
+    },
+    "ine109": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: A. 2001:1111:2222:15::/64. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine109"
+    },
+    "ine110": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: B. The Interface Identifier. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine110"
+    },
+    "ine111": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: C. (config-if)#ipv6 address 2001:2222::4567/64. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine111"
+    },
+    "ine112": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: E. 2001:22::2222:faff:fefb:1111/64. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine112"
+    },
+    "ine113": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: B. (config)#ipv6 unicast-routing. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine113"
+    },
+    "ine114": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: A. DHCPv6. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine114"
+    },
+    "ine115": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answers: B. The addresses start with the well-known pattern of FE80:; E. The link-local address of a node is automatically generated. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine115"
+    },
+    "ine116": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: A. (config-if)#ipv6 enable. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine116"
+    },
+    "ine117": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine117"
+    },
+    "ine118": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: C. FF05::22ab. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine118"
+    },
+    "ine119": {
+      "topicName": "IPv6 addressing",
+      "topic": "IPv6 addresses are 128 bits, written as eight hexadecimal groups. Leading zeros in a group and one longest run of zero groups can be compressed with ::. A /64 is the normal host prefix. Global unicast addresses are routable, link-local addresses (FE80::/10) stay on one link, unique local addresses (FC00::/7) are private, and multicast (FF00::/8) replaces broadcast.",
+      "correct": "Keyed answer: B. ::1. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine119"
+    },
+    "ine120": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: D. 802.11. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine120"
+    },
+    "ine121": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: A. BSS. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine121"
+    },
+    "ine122": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: A. It is the MAC address of the access point. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine122"
+    },
+    "ine123": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: C. SSID. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine123"
+    },
+    "ine124": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: C. Distribution System. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine124"
+    },
+    "ine125": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: E. None of these answers are correct. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine125"
+    },
+    "ine126": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: B. It requires at least two access points connected to the same distribution system.; C. If using two-or-more access points, they should all advertise the same SSIDs. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine126"
+    },
+    "ine127": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: B. Two wireless stations; C. An RF channel. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine127"
+    },
+    "ine128": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: B. Hz. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine128"
+    },
+    "ine129": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: C. 5KHz. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine129"
+    },
+    "ine130": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: B. 2.4Ghz; D. 5Ghz. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine130"
+    },
+    "ine131": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: A. 1; D. 6; E. 11. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine131"
+    },
+    "ine132": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: B. 802.11b; E. 802.11g. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine132"
+    },
+    "ine133": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answers: A. All clients in the same BSS must use the same encryption method.; D. Each client is given a unique encryption key. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine133"
+    },
+    "ine134": {
+      "topicName": "Wireless & WLAN",
+      "topic": "Wireless LANs use IEEE 802.11 standards in the 2.4 GHz, 5 GHz, and 6 GHz bands. Non-overlapping 2.4 GHz channels are 1, 6, and 11; 5 GHz offers many more channels. An SSID names a WLAN; a BSS is one access point's cell, an ESS extends coverage across access points, and an IBSS is an ad-hoc network. WPA2/WPA3 protect traffic with encryption.",
+      "correct": "Keyed answer: A. To encrypt packets sent from the access point meant for every station to receive.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine134"
+    },
+    "ine135": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: B. KVM. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine135"
+    },
+    "ine136": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: A. A single physical server running two or more operating systems (OS).. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine136"
+    },
+    "ine137": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: C. The total quantity of simultaneous threads that can be processed.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine137"
+    },
+    "ine138": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine138"
+    },
+    "ine139": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: E. All these answers are correct. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine139"
+    },
+    "ine140": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: B. X=ToR; C. Y=EoR. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine140"
+    },
+    "ine141": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: A. Quantity of vCPUs; B. Amount of RAM needed. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine141"
+    },
+    "ine142": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: D. Nexus 1000v. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine142"
+    },
+    "ine143": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: B. NIC; C. RAM; E. CPU. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine143"
+    },
+    "ine144": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: A. An Operating System (OS); D. Application code; E. Application Libraries. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine144"
+    },
+    "ine145": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: A. Containers are typically smaller in size than Virtual Machines; D. VMs are primarily designed to virtualize hardware so that multiple operating systems can be run on a single machine.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine145"
+    },
+    "ine146": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: A. snapshot. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine146"
+    },
+    "ine147": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: A. Type-1. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine147"
+    },
+    "ine148": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: C. To keep customer traffic isolated from each other.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine148"
+    },
+    "ine149": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answers: B. VirtualBox; D. VMware Workstation. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine149"
+    },
+    "ine150": {
+      "topicName": "Virtualization & cloud",
+      "topic": "Virtualization lets one physical host run multiple isolated virtual machines. A Type-1 hypervisor runs directly on hardware; a Type-2 hypervisor runs on a host OS. Containers share the host kernel and package an application with its dependencies. Virtual networks, VRFs, and virtual switches provide isolation and connectivity in data centers.",
+      "correct": "Keyed answer: D. The update will be processed but not forwarded. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine150"
+    },
+    "ine151": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine151"
+    },
+    "ine152": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Study-only task: this PDF question is a diagram, matching, or label-the-diagram exercise without a machine-readable check-mark key. Use the question and answer screenshots to review the expected pairing or labels.",
+      "distractors": {},
+      "confidence": "none",
+      "source": "pdf-pairing-task",
+      "questionId": "ine152"
+    },
+    "ine153": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: D. Destination MAC field. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine153"
+    },
+    "ine154": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answers: A. Discard a frame; B. Forward a frame; D. Flood a frame. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine154"
+    },
+    "ine155": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answers: A. CAM table; C. MAC table; E. Bridging table. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine155"
+    },
+    "ine156": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: C. Source MAC field. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine156"
+    },
+    "ine157": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: E. Answers A-D are correct. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine157"
+    },
+    "ine158": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: B. FFFF:FFFF:FFFF. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine158"
+    },
+    "ine159": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: C. It creates only one active path between any two pairs of LAN segments. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine159"
+    },
+    "ine160": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answers: B. Interfaces are enabled by default; D. By default, all interfaces are assigned to VLAN-1; E. STP is enabled by default. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine160"
+    },
+    "ine161": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: C. The MAC entry is maintained by receiving Ethernet frames from the host. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine161"
+    },
+    "ine162": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: D. 300-seconds. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine162"
+    },
+    "ine163": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answers: A. The new MAC address will be learned.; B. The oldest MAC in the table will be purged.. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine163"
+    },
+    "ine164": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: D. Interface VLAN 1. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine164"
+    },
+    "ine165": {
+      "topicName": "Ethernet switching",
+      "topic": "A switch learns source MAC addresses and stores them in its MAC address table with the associated port and VLAN. It forwards known unicast frames out the matching port, floods unknown unicast, broadcast, and multicast frames, and filters frames within the same VLAN. The Ethernet frame includes preamble, SFD, destination/source MAC, type, data, and FCS fields.",
+      "correct": "Keyed answer: D. VLAN-2 does not exist on the switch. The PDF answer slide marks the correct row or rows with a check mark.",
+      "distractors": {},
+      "confidence": "high",
+      "source": "pdf-answer-key",
+      "questionId": "ine165"
+    }
+  }
+}
